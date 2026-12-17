@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "gameId": "ps2-eternal-ring",
+  "gameKey": "eternal-ring",
+  "displayTitle": "Eternal Ring",
+  "platform": "ps2",
+  "platformLabel": "PlayStation 2",
+  "releaseDate": "2000-03-04",
+  "releaseYear": "2000",
+  "developer": "FromSoftware",
+  "publisher": "FromSoftware / Agetec",
+  "genre": "First-Person Action RPG",
+  "summary": "Eternal Ring is a 2000 first-person fantasy action RPG developed by FromSoftware for PlayStation 2, following Cain Morgan across the Island of No Return while forging elemental magic rings.",
+  "libretroSystem": "Sony_-_PlayStation_2",
+  "libretroName": "Eternal Ring (USA)"
+}

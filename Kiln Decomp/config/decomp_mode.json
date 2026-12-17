@@ -1,0 +1,11 @@
+{
+  "mode": "semantic",
+  "verify_label": "Semantic C99 + Oracle",
+  "compiler": "clang -std=gnu99",
+  "sdk_policy": "quarantined",
+  "oracle_repo": "../recomp",
+  "port_repo": "../island-of-no-return",
+  "platform": "ps2",
+  "game": "Eternal Ring",
+  "binary_id": "SLUS_200.15"
+}

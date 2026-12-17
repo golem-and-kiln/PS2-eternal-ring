@@ -1,0 +1,123 @@
+{
+  "platform": "ps2",
+  "headers": [
+    "../src/game/common.h",
+    "../src/game/math/vu0.h"
+  ],
+  "sources": [
+    "src/game/math/vu0.c"
+  ],
+  "include_dirs": [
+    "include",
+    "src/game"
+  ],
+  "float_epsilon": 0.0001,
+  "functions": [
+    {
+      "name": "Vector_Copy",
+      "address": "0x001C9B18",
+      "oracle_symbol": "sub_001C9B18_0x1c9b18",
+      "return_type": "void",
+      "verify_mode": "shadow_struct",
+      "args": [
+        { "name": "dst", "type": "void *", "reg_kind": "ptr", "struct_size": 16, "inout": true },
+        { "name": "src", "type": "void *", "reg_kind": "ptr", "struct_size": 16 }
+      ]
+    },
+    {
+      "name": "Vector_CopyQuadword",
+      "address": "0x001C9B28",
+      "oracle_symbol": "sub_001C9B28_0x1c9b28",
+      "return_type": "void",
+      "verify_mode": "shadow_struct",
+      "args": [
+        { "name": "dst", "type": "void *", "reg_kind": "ptr", "struct_size": 16, "inout": true },
+        { "name": "src", "type": "void *", "reg_kind": "ptr", "struct_size": 16 }
+      ]
+    },
+    {
+      "name": "Vector_Add",
+      "address": "0x001C9FE8",
+      "oracle_symbol": "sub_001C9FE8_0x1c9fe8",
+      "return_type": "void",
+      "verify_mode": "shadow_struct",
+      "args": [
+        { "name": "dst", "type": "void *", "reg_kind": "ptr", "struct_size": 12, "inout": true },
+        { "name": "lhs", "type": "void *", "reg_kind": "ptr", "struct_size": 16 },
+        { "name": "rhs", "type": "void *", "reg_kind": "ptr", "struct_size": 16 }
+      ]
+    },
+    {
+      "name": "Vector_Add4",
+      "address": "0x001CA000",
+      "oracle_symbol": "sub_001CA000_0x1ca000",
+      "return_type": "void",
+      "verify_mode": "shadow_struct",
+      "args": [
+        { "name": "dst", "type": "void *", "reg_kind": "ptr", "struct_size": 16, "inout": true },
+        { "name": "lhs", "type": "void *", "reg_kind": "ptr", "struct_size": 16 },
+        { "name": "rhs", "type": "void *", "reg_kind": "ptr", "struct_size": 16 }
+      ]
+    },
+    {
+      "name": "Vector_Subtract",
+      "address": "0x001CA018",
+      "oracle_symbol": "sub_001CA018_0x1ca018",
+      "return_type": "void",
+      "verify_mode": "shadow_struct",
+      "args": [
+        { "name": "dst", "type": "void *", "reg_kind": "ptr", "struct_size": 12, "inout": true },
+        { "name": "lhs", "type": "void *", "reg_kind": "ptr", "struct_size": 16 },
+        { "name": "rhs", "type": "void *", "reg_kind": "ptr", "struct_size": 16 }
+      ]
+    },
+    {
+      "name": "Vector_Subtract4",
+      "address": "0x001CA030",
+      "oracle_symbol": "sub_001CA030_0x1ca030",
+      "return_type": "void",
+      "verify_mode": "shadow_struct",
+      "args": [
+        { "name": "dst", "type": "void *", "reg_kind": "ptr", "struct_size": 16, "inout": true },
+        { "name": "lhs", "type": "void *", "reg_kind": "ptr", "struct_size": 16 },
+        { "name": "rhs", "type": "void *", "reg_kind": "ptr", "struct_size": 16 }
+      ]
+    },
+    {
+      "name": "Vector_Scale",
+      "address": "0x001CA048",
+      "oracle_symbol": "sub_001CA048_0x1ca048",
+      "return_type": "void",
+      "verify_mode": "shadow_struct",
+      "args": [
+        { "name": "dst", "type": "void *", "reg_kind": "ptr", "struct_size": 12, "inout": true },
+        { "name": "src", "type": "void *", "reg_kind": "ptr", "struct_size": 16 },
+        { "name": "scale", "type": "f32", "reg_kind": "fpr" }
+      ]
+    },
+    {
+      "name": "Vector_Scale4",
+      "address": "0x001CA060",
+      "oracle_symbol": "sub_001CA060_0x1ca060",
+      "return_type": "void",
+      "verify_mode": "shadow_struct",
+      "args": [
+        { "name": "dst", "type": "void *", "reg_kind": "ptr", "struct_size": 16, "inout": true },
+        { "name": "src", "type": "void *", "reg_kind": "ptr", "struct_size": 16 },
+        { "name": "scale", "type": "f32", "reg_kind": "fpr" }
+      ]
+    },
+    {
+      "name": "Vector_Cross",
+      "address": "0x001CA078",
+      "oracle_symbol": "sub_001CA078_0x1ca078",
+      "return_type": "void",
+      "verify_mode": "shadow_struct",
+      "args": [
+        { "name": "dst", "type": "void *", "reg_kind": "ptr", "struct_size": 12, "inout": true },
+        { "name": "lhs", "type": "void *", "reg_kind": "ptr", "struct_size": 16 },
+        { "name": "rhs", "type": "void *", "reg_kind": "ptr", "struct_size": 16 }
+      ]
+    }
+  ]
+}

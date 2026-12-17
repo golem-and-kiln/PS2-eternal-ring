@@ -1,0 +1,183 @@
+{
+  "elf_name": "SLUS_200.15",
+  "size_bytes": 2485924,
+  "sha256": "fd87861406402f113329a2b05d267528b8d51f48c20024239cf6d5b91c8e4a6d",
+  "e_machine": 8,
+  "e_flags": "0x20924001",
+  "entry_point": "0x00100008",
+  "gp_value": "0x00360b70",
+  "gp_source": ".reginfo (ri_gp_value)",
+  "is_unstripped": false,
+  "symtab_total_entries": 0,
+  "symtab_function_count": 0,
+  "estimated_mips_stack_prologues": 2465,
+  "segments": [
+    {
+      "index": 0,
+      "vaddr": "0x00100000",
+      "file_offset": "0x00001000",
+      "file_size": 2475024,
+      "mem_size": 27769504,
+      "flags": "RWX"
+    }
+  ],
+  "sections": [
+    {
+      "index": 1,
+      "name": ".text",
+      "vaddr": "0x00100000",
+      "file_offset": "0x00001000",
+      "size": 983892
+    },
+    {
+      "index": 2,
+      "name": ".vutext",
+      "vaddr": "0x001f0354",
+      "file_offset": "0x000f1354",
+      "size": 0
+    },
+    {
+      "index": 3,
+      "name": ".reginfo",
+      "vaddr": "0x001f0354",
+      "file_offset": "0x0025d494",
+      "size": 24
+    },
+    {
+      "index": 4,
+      "name": ".data",
+      "vaddr": "0x001f0380",
+      "file_offset": "0x000f1380",
+      "size": 1450992
+    },
+    {
+      "index": 5,
+      "name": ".vudata",
+      "vaddr": "0x00352770",
+      "file_offset": "0x00253770",
+      "size": 5680
+    },
+    {
+      "index": 6,
+      "name": ".rodata",
+      "vaddr": "0x00353e00",
+      "file_offset": "0x00254e00",
+      "size": 19736
+    },
+    {
+      "index": 7,
+      "name": ".lit4",
+      "vaddr": "0x00358b80",
+      "file_offset": "0x00259b80",
+      "size": 11268
+    },
+    {
+      "index": 8,
+      "name": ".sdata",
+      "vaddr": "0x0035b800",
+      "file_offset": "0x0025c800",
+      "size": 3088
+    },
+    {
+      "index": 9,
+      "name": ".sbss",
+      "vaddr": "0x0035c480",
+      "file_offset": "0x0025d480",
+      "size": 236
+    },
+    {
+      "index": 10,
+      "name": ".bss",
+      "vaddr": "0x0035c580",
+      "file_offset": "0x0025d494",
+      "size": 25294112
+    },
+    {
+      "index": 11,
+      "name": ".vubss",
+      "vaddr": "0x01b7baa0",
+      "file_offset": "0x0025d494",
+      "size": 0
+    },
+    {
+      "index": 12,
+      "name": ".DVP.ovlytab",
+      "vaddr": "0x01b7baa0",
+      "file_offset": "0x0025d4ac",
+      "size": 48
+    },
+    {
+      "index": 13,
+      "name": ".DVP.ovlystrtab",
+      "vaddr": "0x01b7baa0",
+      "file_offset": "0x0025d4dc",
+      "size": 130
+    },
+    {
+      "index": 14,
+      "name": ".DVP.overlay..0x2000.625463.19.0",
+      "vaddr": "0x00000000",
+      "file_offset": "0x0025d55e",
+      "size": 1760
+    },
+    {
+      "index": 15,
+      "name": ".DVP.overlay..0x1000.625463.38.1",
+      "vaddr": "0x00000000",
+      "file_offset": "0x0025dc3e",
+      "size": 1336
+    },
+    {
+      "index": 16,
+      "name": ".DVP.overlay..0x0.625463.59.2",
+      "vaddr": "0x00000000",
+      "file_offset": "0x0025e176",
+      "size": 1184
+    },
+    {
+      "index": 17,
+      "name": ".DVP.overlay..0x3000.625463.83.3",
+      "vaddr": "0x00000000",
+      "file_offset": "0x0025e616",
+      "size": 1168
+    },
+    {
+      "index": 18,
+      "name": ".shstrtab",
+      "vaddr": "0x00000000",
+      "file_offset": "0x0025eaa6",
+      "size": 261
+    }
+  ],
+  "detected_sdk_markers": [
+    "_start",
+    "printf",
+    "sceCd",
+    "sceGs",
+    "sceMpeg",
+    "sceSif"
+  ],
+  "sample_disc_and_asset_strings": [
+    "cdrom0:\\IOPRP165.IMG;1",
+    "cdrom0:\\IOP\\SIO2MAN.IRX;1",
+    "cdrom0:\\IOP\\PADMAN.IRX;1",
+    "cdrom0:\\IOP\\MCMAN.IRX;1",
+    "cdrom0:\\IOP\\MCSERV.IRX;1",
+    "cdrom0:\\IOP\\LIBSD.IRX;1",
+    "cdrom0:\\IOP\\MODMIDI.IRX;1",
+    "cdrom0:\\IOP\\MODHSYN.IRX;1",
+    "cdrom0:\\IOP\\SDRDRV.IRX;1",
+    "cdrom0:\\IOP\\FSIOPSND.IRX;1",
+    "AGETEC.PSS",
+    "EROPEN.PSS",
+    "ERDEMO.PSS",
+    "TEXT0.PSS",
+    "TEXT1.PSS",
+    "STAFF.PSS",
+    "cdrom0:\\%s;1",
+    "libmc: too old release of mcserv.irx",
+    "libmc: too old release of mcman.irx",
+    ".data"
+  ],
+  "sample_unstripped_functions": []
+}

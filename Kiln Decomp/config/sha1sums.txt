@@ -1,0 +1,4 @@
+# SHA-1 digests of the USA retail Eternal Ring (SLUS-20015) files.
+6087a8cadb7538a849a4f5760502a39daa6a12af  SLUS_200.15
+3bd68188e47f64472ce1253ea02ff188d62e37ef  er.rom
+f27b56ebffa8dfc18c669493661b172fb488b940  SYSTEM.CNF

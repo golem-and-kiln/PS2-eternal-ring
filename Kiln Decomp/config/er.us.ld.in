@@ -1,0 +1,38 @@
+/* Linker script for SLUS_200.15 (USA retail), GNU ld 2.10.
+ * Output-section addresses are the retail ELF's. tools/gen_ninja.py expands
+ * each @INPUTS:<section>@ into that section's inputs in link order and writes
+ * build/er.ld (ld 2.10 has no INCLUDE inside an output section). */
+ENTRY(_start)
+SECTIONS
+{
+    _gp = 0x00360B70;
+    /* crt0's _start hands _stack, _stack_size and _heap_size to SetupThread
+     * and SetupHeap; the values are the retail lui/addiu immediates. */
+    _stack = -1;
+    _stack_size = 0x00100000;
+    _heap_size = -1;
+
+    .text    0x00100000 : {
+        @INPUTS:text@
+    }
+    .vutext  0x001F0354 : { *(.vutext) }
+    .reginfo 0x001F0354 : { *(.reginfo) }
+    .data    0x001F0380 : {
+        @INPUTS:data@
+    }
+    .vudata  0x00352770 : { *(.vudata) }
+    .rodata  0x00353E00 : {
+        @INPUTS:rodata@
+    }
+    .lit4    0x00358B80 : {
+        @INPUTS:lit4@
+    }
+    .sdata   0x0035B800 : { *(.sdata) }
+    _fbss = 0x0035C480;
+    .sbss    0x0035C480 (NOLOAD) : { *(.sbss) *(.scommon) }
+    .bss     0x0035C580 (NOLOAD) : { *(.bss) *(COMMON) }
+    .vubss   . (NOLOAD) : { *(.vubss) }
+    _end = .;
+
+    /DISCARD/ : { *(.mdebug) *(.pdr) *(.comment) *(.gnu.attributes) *(.MIPS.abiflags) }
+}

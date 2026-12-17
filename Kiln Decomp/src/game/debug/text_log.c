@@ -1,0 +1,218 @@
+/* Debug 4-bit font upload, GS state setup, and buffered text overlay (TextLog_LoadFont..TextLog_SetColor). */
+#include "debug/text_log.h"
+#include "gfx/gs.h"
+#include <eeregs.h>
+#include <libdma.h>
+#include <libgraph.h>
+#include <eekernel.h>
+#include <stdarg.h>
+#include <stdint.h>
+#include <stdio.h>
+#include <string.h>
+
+static u32 font_flush_packet[8] __attribute__((aligned(16)));
+static int gs_regs_packet[0x18] __attribute__((aligned(16)));
+static TextLog text_log;
+static TextLogPacket text_log_packet;
+
+void TextLog_LoadFont(int font_base, int palette_base) {
+    sceGsLoadImage image;
+    u32 *packet;
+
+    sceDmaGetChan(2);
+    text_log.font_base = font_base;
+    text_log.font_buffer_width = 4;
+    text_log.palette_base = palette_base;
+    sceGsSetDefLoadImage(&image, text_log.font_base, text_log.font_buffer_width, 0x14, 0, 0, 0x100, 0x80);
+    FlushCache(0);
+    sceGsExecLoadImage(&image, text_log_font);
+    while ((*D2_CHCR & D_CHCR_STR) || (*GIF_STAT & GIF_STAT_APATH)) {
+    }
+    sceGsSetDefLoadImage(&image, text_log.palette_base, 1, 0, 0, 0, 8, 2);
+    FlushCache(0);
+    sceGsExecLoadImage(&image, text_log_font_palette);
+    while ((*D2_CHCR & D_CHCR_STR) || (*GIF_STAT & GIF_STAT_APATH)) {
+    }
+    packet = (u32 *)((uintptr_t)font_flush_packet | EE_UNCACHED_ALIAS);
+    *packet++ = 0x8001;
+    *packet++ = 0x10004000;
+    *packet++ = 0xE;
+    *packet++ = 0;
+    *packet++ = 0xFFFFFFFF;
+    *packet++ = 0;
+    *packet++ = 3;
+    *packet = 0;
+    while (*D2_CHCR & D_CHCR_STR) {
+    }
+    *D2_QWC = 2;
+    *D2_MADR = (s32)(uintptr_t)font_flush_packet;
+    *D2_CHCR = D_CHCR_STR;
+}
+
+void TextLog_SetWindow(int window_x, int window_y, int width, int height, int offset_x, int offset_y,
+                       int screen_width, int screen_height, int depth) {
+    TextLog *log = &text_log;
+
+    log->left = window_x + offset_x - screen_width / 2;
+    log->top = window_y / 2 + offset_y - screen_height / 2;
+    log->width = width;
+    log->height = height / 2;
+    log->depth = depth;
+    log->red = log->green = log->blue = 0xFF;
+    if (width < 0x10) {
+        log->width = 0x10;
+    }
+    log->used = 0;
+    log->packet = (TextLogGlyph *)&text_log_packet;
+}
+
+#define TEXT_LOG_UV_ONE_TEXEL 0x10
+
+void TextLog_PutChar(char character, int pos_x, int pos_y, int pos_z) {
+    TextLog *log = &text_log;
+    TextLogGlyph *glyph = log->packet;
+    int code;
+    int tex_u;
+    int tex_v;
+
+    code = character;
+    if (code <= 0x20) {
+        code = 0x80;
+    }
+    glyph->corners[0].red = log->red;
+    glyph->corners[0].green = log->green;
+    glyph->corners[0].blue = log->blue;
+    glyph->corners[0].alpha = 0x80;
+    tex_u = (((code - 0x21) & 0xF) << 8) | TEXT_LOG_UV_ONE_TEXEL;
+    tex_v = (((code - 0x21) / 16) << 8) | TEXT_LOG_UV_ONE_TEXEL;
+    glyph->corners[0].tex_u = tex_u;
+    glyph->corners[0].tex_v = tex_v;
+    glyph->corners[0].pos_x = pos_x << 4;
+    glyph->corners[0].pos_y = pos_y << 4;
+    glyph->corners[0].pos_z = pos_z << 4;
+    glyph->corners[1].red = log->red;
+    glyph->corners[1].green = log->green;
+    glyph->corners[1].blue = log->blue;
+    glyph->corners[1].alpha = 0x80;
+    glyph->corners[1].tex_u = tex_u + 0x100;
+    glyph->corners[1].tex_v = tex_v + 0x100;
+    glyph->corners[1].pos_x = (pos_x + 16) << 4;
+    glyph->corners[1].pos_y = (pos_y + 8) << 4;
+    glyph->corners[1].pos_z = pos_z << 4;
+    log->packet = glyph + 1;
+}
+
+void TextLog_SendGsRegs(void) {
+    int *packet;
+
+    packet = (int *)((uintptr_t)gs_regs_packet | EE_UNCACHED_ALIAS);
+    *packet++ = 0x8005;
+    *packet++ = 0x10004000;
+    *packet++ = 0xE;
+    *packet++ = 0;
+    *(u64 *)packet = (u64)text_log.font_base | ((u64)text_log.font_buffer_width << 14) | ((u64)0x14 << 20) |
+                     ((u64)8 << 26) | ((u64)7 << 30) | ((u64)1 << 34) | ((u64)0 << 35) |
+                     ((u64)text_log.palette_base << 37) | ((u64)0 << 51) | ((u64)0 << 55) | ((u64)4 << 61);
+    packet += 2;
+    *(u64 *)packet = 6;
+    packet += 2;
+    *(u64 *)packet = 0x60;
+    packet += 2;
+    *(u64 *)packet = 0x14;
+    packet += 2;
+    *(u64 *)packet = 0;
+    packet += 2;
+    *(u64 *)packet = 0x49;
+    packet += 2;
+    *(u64 *)packet = 0x44;
+    packet += 2;
+    *(u64 *)packet = 0x42;
+    packet += 2;
+    *(u64 *)packet = 1;
+    ((u64 *)packet)[1] = 0x1C;
+    while (*D2_CHCR & D_CHCR_STR) {
+    }
+    *D2_QWC = 6;
+    *D2_MADR = (s32)(uintptr_t)gs_regs_packet;
+    *D2_CHCR = D_CHCR_STR;
+}
+
+void TextLog_AppendV(char *format, va_list args) {
+    char line[0x400];
+    TextLog *log;
+    char *text;
+    int length;
+    int used;
+
+    vsprintf(line, format, args);
+    length = strlen(line);
+    log = &text_log;
+    used = log->used;
+    if (length + used >= 0x801) {
+        length = 0x800 - used;
+    }
+    text = log->text;
+    memcpy(text + used, line, length);
+    log->used += length;
+}
+
+void TextLog_Printf(char *format, ...) {
+    va_list args;
+
+    va_start(args, format);
+    TextLog_AppendV(format, args);
+    va_end(args);
+}
+
+void TextLog_Flush(void) {
+    TextLogPacket *packet = &text_log_packet;
+    int vertex_count = 0;
+    int remaining = text_log.used;
+    char *text = text_log.text;
+    int pos_x;
+    int pos_y;
+
+    text_log.packet = packet->glyphs;
+    pos_x = text_log.left;
+    pos_y = text_log.top;
+    while (remaining-- != 0) {
+        if (*text == '\n') {
+            pos_y += 8;
+            pos_x = text_log.left;
+        } else {
+            TextLog_PutChar(*text, pos_x, pos_y, text_log.depth);
+            pos_x += 16;
+            vertex_count += 2;
+            if (text_log.left + text_log.width - 16 < pos_x) {
+                pos_x = text_log.left;
+                pos_y += 8;
+            }
+        }
+        if (text_log.top + text_log.height - 8 < pos_y) {
+            break;
+        }
+        text++;
+    }
+    if (vertex_count != 0) {
+        TextLog_SendGsRegs();
+        packet->tag[0] = vertex_count | GIF_TAG_EOP;
+        packet->tag[1] = 0x30AB4000;
+        packet->tag[2] = 0x413;
+        packet->tag[3] = 0;
+        FlushCache(0);
+        while (*D2_CHCR & D_CHCR_STR) {
+        }
+        *D2_QWC = (s32)(((uintptr_t)text_log.packet - (uintptr_t)&text_log_packet) >> 4);
+        *D2_MADR = (s32)((uintptr_t)&text_log_packet & 0x7FFFFFFFULL);
+        *D2_CHCR = D_CHCR_STR;
+    }
+    text_log.used = 0;
+}
+
+void TextLog_SetColor(int *color) {
+    TextLog *log = &text_log;
+
+    log->red = color[0];
+    log->green = color[1];
+    log->blue = color[2];
+}

@@ -1,0 +1,189 @@
+{
+  "game": "Eternal Ring",
+  "boot_elf": "SLUS_200.15",
+  "entry_pc": "0x00100008",
+  "crc32": "0xA91D8447",
+  "already_stubbed_in_recomp": 250,
+  "recovered_dropped_config_stubs": 0,
+  "recovered_rodata_sdk_stubs": 0,
+  "total_auto_bound_handlers": 0,
+  "recovered_indirect_table_entries": 0,
+  "recovered_indirect_resume_pcs": 0,
+  "skipped_todo_stubs_preserved_as_mips": [],
+  "sif_rpc_sid_audit": [
+    {
+      "sid": "0x80000001",
+      "service": "FILEIO (BIOS ROM)",
+      "known_hle_or_emu": true,
+      "callsites": [
+        "0x001D2B08",
+        "0x001D4238",
+        "0x001D4244"
+      ]
+    },
+    {
+      "sid": "0x80000002",
+      "service": "SIFCMD_CHANGE_SADDR (Kernel)",
+      "known_hle_or_emu": true,
+      "callsites": [
+        "0x001D1CD0",
+        "0x001D1CE8",
+        "0x001D1D18",
+        "0x001D3B88",
+        "0x001D4260"
+      ]
+    },
+    {
+      "sid": "0x80000003",
+      "service": "IOPHEAP (BIOS ROM)",
+      "known_hle_or_emu": true,
+      "callsites": [
+        "0x001D32C0",
+        "0x001D3B08"
+      ]
+    },
+    {
+      "sid": "0x80000006",
+      "service": "LOADFILE / MODLOAD (BIOS ROM)",
+      "known_hle_or_emu": true,
+      "callsites": [
+        "0x001D34F8"
+      ]
+    },
+    {
+      "sid": "0x80000008",
+      "service": "SIF_CMDC_INIT_CMD (Kernel)",
+      "known_hle_or_emu": true,
+      "callsites": [
+        "0x001D1C4C",
+        "0x001D1F9C",
+        "0x001D21C8",
+        "0x001D28E0"
+      ]
+    },
+    {
+      "sid": "0x80000009",
+      "service": "SIF_CMDC_RPC_END (Kernel)",
+      "known_hle_or_emu": true,
+      "callsites": [
+        "0x001D1C84",
+        "0x001D1EDC",
+        "0x001D2178",
+        "0x001D2280",
+        "0x001D22C4"
+      ]
+    },
+    {
+      "sid": "0x8000000A",
+      "service": "SIF_CMDC_RPC_BIND (Kernel)",
+      "known_hle_or_emu": true,
+      "callsites": [
+        "0x001D1C9C",
+        "0x001D1EB4",
+        "0x001D2498",
+        "0x001D24F0",
+        "0x001D28C0"
+      ]
+    },
+    {
+      "sid": "0x8000000C",
+      "service": "SIF_CMDC_RPC_CALL (Kernel)",
+      "known_hle_or_emu": true,
+      "callsites": [
+        "0x001D1CB4",
+        "0x001D1F7C",
+        "0x001D2058",
+        "0x001D209C"
+      ]
+    },
+    {
+      "sid": "0x80000100",
+      "service": "PADMAN_0 (HLE / PS2_Peripherals)",
+      "known_hle_or_emu": true,
+      "callsites": [
+        "0x001D6360"
+      ]
+    },
+    {
+      "sid": "0x80000101",
+      "service": "PADMAN_1 (HLE / PS2_Peripherals)",
+      "known_hle_or_emu": true,
+      "callsites": [
+        "0x001D63B4"
+      ]
+    },
+    {
+      "sid": "0x80000400",
+      "service": "MCSERV (HLE / 8MB Virtual MC)",
+      "known_hle_or_emu": true,
+      "callsites": [
+        "0x001E2D5C"
+      ]
+    },
+    {
+      "sid": "0x80000592",
+      "service": "CDVDFSV_INIT (BIOS ROM HLE)",
+      "known_hle_or_emu": true,
+      "callsites": [
+        "0x001D9B30"
+      ]
+    },
+    {
+      "sid": "0x80000593",
+      "service": "CDVDFSV_SCMD (BIOS ROM HLE)",
+      "known_hle_or_emu": true,
+      "callsites": [
+        "0x001D99C0"
+      ]
+    },
+    {
+      "sid": "0x80000595",
+      "service": "CDVDFSV_NCMD (BIOS ROM HLE)",
+      "known_hle_or_emu": true,
+      "callsites": [
+        "0x001D8AD8"
+      ]
+    },
+    {
+      "sid": "0x80000596",
+      "service": "CDVDFSV_SEARCHFILE_ALT (BIOS ROM HLE)",
+      "known_hle_or_emu": true,
+      "callsites": [
+        "0x001D8628"
+      ]
+    },
+    {
+      "sid": "0x80000597",
+      "service": "CDVDFSV_SEARCHFILE (BIOS ROM HLE)",
+      "known_hle_or_emu": true,
+      "callsites": [
+        "0x001D87E0"
+      ]
+    },
+    {
+      "sid": "0x8000059A",
+      "service": "CDVDFSV_DISKREADY (BIOS ROM HLE)",
+      "known_hle_or_emu": true,
+      "callsites": [
+        "0x001D9DC0"
+      ]
+    },
+    {
+      "sid": "0x80000701",
+      "service": "SDRDRV_MAIN (ps2xIOP + IopEmulator)",
+      "known_hle_or_emu": true,
+      "callsites": [
+        "0x001E27B0"
+      ]
+    },
+    {
+      "sid": "0x80000704",
+      "service": "SDRDRV_CB (ps2xIOP + IopEmulator)",
+      "known_hle_or_emu": true,
+      "callsites": [
+        "0x001E2BE4"
+      ]
+    }
+  ],
+  "bindings": []
+}

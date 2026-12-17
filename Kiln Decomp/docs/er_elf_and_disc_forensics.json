@@ -1,0 +1,1035 @@
+{
+  "disc": {
+    "iso_name": "Eternal Ring.iso",
+    "iso_size_bytes": 4637687808,
+    "volume_id": "",
+    "volume_sectors": 2264496,
+    "system_cnf": "BOOT2 = cdrom0:\\SLUS_200.15;1\r\nVER = 1.00\r\nVMODE = NTSC\r\n\u001a",
+    "system_cnf_sha1": "f27b56ebffa8dfc18c669493661b172fb488b940",
+    "files": [
+      {
+        "path": "SYSTEM.CNF",
+        "lsn": 1100000,
+        "size": 58
+      },
+      {
+        "path": "IOP/FSIOPSND.IRX",
+        "lsn": 1101264,
+        "size": 47553
+      },
+      {
+        "path": "IOP/LIBSD.IRX",
+        "lsn": 1101288,
+        "size": 24909
+      },
+      {
+        "path": "IOP/MCMAN.IRX",
+        "lsn": 1101301,
+        "size": 82021
+      },
+      {
+        "path": "IOP/MCSERV.IRX",
+        "lsn": 1101342,
+        "size": 5865
+      },
+      {
+        "path": "IOP/MODHSYN.IRX",
+        "lsn": 1101345,
+        "size": 36997
+      },
+      {
+        "path": "IOP/MODMIDI.IRX",
+        "lsn": 1101364,
+        "size": 19557
+      },
+      {
+        "path": "IOP/PADMAN.IRX",
+        "lsn": 1101374,
+        "size": 42613
+      },
+      {
+        "path": "IOP/SDRDRV.IRX",
+        "lsn": 1101395,
+        "size": 6865
+      },
+      {
+        "path": "IOP/SIO2MAN.IRX",
+        "lsn": 1101399,
+        "size": 8317
+      },
+      {
+        "path": "ERDATA.BIN",
+        "lsn": 1101404,
+        "size": 432832512
+      },
+      {
+        "path": "AGETEC.PSS",
+        "lsn": 1541134,
+        "size": 6766596
+      },
+      {
+        "path": "EROPEN.PSS",
+        "lsn": 1544439,
+        "size": 60620804
+      },
+      {
+        "path": "ERDEMO.PSS",
+        "lsn": 1574040,
+        "size": 55721988
+      },
+      {
+        "path": "TEXT0.PSS",
+        "lsn": 1601249,
+        "size": 110051332
+      },
+      {
+        "path": "TEXT1.PSS",
+        "lsn": 1654986,
+        "size": 88752132
+      },
+      {
+        "path": "STAFF.PSS",
+        "lsn": 1698323,
+        "size": 85770244
+      },
+      {
+        "path": "VOICE/VOICEALL.ADX",
+        "lsn": 1312748,
+        "size": 467734528
+      },
+      {
+        "path": "DUMMY.OUT",
+        "lsn": 1740204,
+        "size": 1073741824
+      },
+      {
+        "path": "SLUS_200.15",
+        "lsn": 1100001,
+        "size": 2485924
+      },
+      {
+        "path": "IOPRP165.IMG",
+        "lsn": 1101215,
+        "size": 98901
+      }
+    ]
+  },
+  "boot_elf": {
+    "name": "SLUS_200.15",
+    "size_bytes": 2485924,
+    "sha1": "6087a8cadb7538a849a4f5760502a39daa6a12af",
+    "sha256": "fd87861406402f113329a2b05d267528b8d51f48c20024239cf6d5b91c8e4a6d",
+    "rom_size_bytes": 2475024,
+    "rom_sha1": "3bd68188e47f64472ce1253ea02ff188d62e37ef",
+    "e_entry": "0x00100008",
+    "e_flags": "0x20924001",
+    "gp_value": "0x00360b70",
+    "program_headers": [
+      {
+        "index": 0,
+        "type": 1,
+        "offset": "0x00001000",
+        "vaddr": "0x00100000",
+        "paddr": "0x00100000",
+        "filesz": 2475024,
+        "filesz_hex": "0x25c410",
+        "memsz": 27769504,
+        "memsz_hex": "0x1a7baa0",
+        "flags": 7,
+        "align": 4096
+      }
+    ],
+    "sections": [
+      {
+        "index": 0,
+        "name": "",
+        "type": 0,
+        "flags": "0x0",
+        "addr": "0x00000000",
+        "offset": "0x00000000",
+        "size": 0,
+        "size_hex": "0x0",
+        "align": 0
+      },
+      {
+        "index": 1,
+        "name": ".text",
+        "type": 1,
+        "flags": "0x6",
+        "addr": "0x00100000",
+        "offset": "0x00001000",
+        "size": 983892,
+        "size_hex": "0xf0354",
+        "align": 64
+      },
+      {
+        "index": 2,
+        "name": ".vutext",
+        "type": 1,
+        "flags": "0x6",
+        "addr": "0x001f0354",
+        "offset": "0x000f1354",
+        "size": 0,
+        "size_hex": "0x0",
+        "align": 1
+      },
+      {
+        "index": 3,
+        "name": ".reginfo",
+        "type": 1879048198,
+        "flags": "0x0",
+        "addr": "0x001f0354",
+        "offset": "0x0025d494",
+        "size": 24,
+        "size_hex": "0x18",
+        "align": 4
+      },
+      {
+        "index": 4,
+        "name": ".data",
+        "type": 1,
+        "flags": "0x3",
+        "addr": "0x001f0380",
+        "offset": "0x000f1380",
+        "size": 1450992,
+        "size_hex": "0x1623f0",
+        "align": 128
+      },
+      {
+        "index": 5,
+        "name": ".vudata",
+        "type": 1,
+        "flags": "0x3",
+        "addr": "0x00352770",
+        "offset": "0x00253770",
+        "size": 5680,
+        "size_hex": "0x1630",
+        "align": 16
+      },
+      {
+        "index": 6,
+        "name": ".rodata",
+        "type": 1,
+        "flags": "0x2",
+        "addr": "0x00353e00",
+        "offset": "0x00254e00",
+        "size": 19736,
+        "size_hex": "0x4d18",
+        "align": 16
+      },
+      {
+        "index": 7,
+        "name": ".lit4",
+        "type": 1,
+        "flags": "0x10000003",
+        "addr": "0x00358b80",
+        "offset": "0x00259b80",
+        "size": 11268,
+        "size_hex": "0x2c04",
+        "align": 4
+      },
+      {
+        "index": 8,
+        "name": ".sdata",
+        "type": 1,
+        "flags": "0x10000003",
+        "addr": "0x0035b800",
+        "offset": "0x0025c800",
+        "size": 3088,
+        "size_hex": "0xc10",
+        "align": 16
+      },
+      {
+        "index": 9,
+        "name": ".sbss",
+        "type": 8,
+        "flags": "0x10000003",
+        "addr": "0x0035c480",
+        "offset": "0x0025d480",
+        "size": 236,
+        "size_hex": "0xec",
+        "align": 16
+      },
+      {
+        "index": 10,
+        "name": ".bss",
+        "type": 8,
+        "flags": "0x3",
+        "addr": "0x0035c580",
+        "offset": "0x0025d494",
+        "size": 25294112,
+        "size_hex": "0x181f520",
+        "align": 128
+      },
+      {
+        "index": 11,
+        "name": ".vubss",
+        "type": 8,
+        "flags": "0x3",
+        "addr": "0x01b7baa0",
+        "offset": "0x0025d494",
+        "size": 0,
+        "size_hex": "0x0",
+        "align": 1
+      },
+      {
+        "index": 12,
+        "name": ".DVP.ovlytab",
+        "type": 2147480608,
+        "flags": "0x1",
+        "addr": "0x01b7baa0",
+        "offset": "0x0025d4ac",
+        "size": 48,
+        "size_hex": "0x30",
+        "align": 4
+      },
+      {
+        "index": 13,
+        "name": ".DVP.ovlystrtab",
+        "type": 3,
+        "flags": "0x1",
+        "addr": "0x01b7baa0",
+        "offset": "0x0025d4dc",
+        "size": 130,
+        "size_hex": "0x82",
+        "align": 1
+      },
+      {
+        "index": 14,
+        "name": ".DVP.overlay..0x2000.625463.19.0",
+        "type": 2147480609,
+        "flags": "0x5",
+        "addr": "0x00000000",
+        "offset": "0x0025d55e",
+        "size": 1760,
+        "size_hex": "0x6e0",
+        "align": 1
+      },
+      {
+        "index": 15,
+        "name": ".DVP.overlay..0x1000.625463.38.1",
+        "type": 2147480609,
+        "flags": "0x5",
+        "addr": "0x00000000",
+        "offset": "0x0025dc3e",
+        "size": 1336,
+        "size_hex": "0x538",
+        "align": 1
+      },
+      {
+        "index": 16,
+        "name": ".DVP.overlay..0x0.625463.59.2",
+        "type": 2147480609,
+        "flags": "0x5",
+        "addr": "0x00000000",
+        "offset": "0x0025e176",
+        "size": 1184,
+        "size_hex": "0x4a0",
+        "align": 1
+      },
+      {
+        "index": 17,
+        "name": ".DVP.overlay..0x3000.625463.83.3",
+        "type": 2147480609,
+        "flags": "0x5",
+        "addr": "0x00000000",
+        "offset": "0x0025e616",
+        "size": 1168,
+        "size_hex": "0x490",
+        "align": 1
+      },
+      {
+        "index": 18,
+        "name": ".shstrtab",
+        "type": 3,
+        "flags": "0x0",
+        "addr": "0x00000000",
+        "offset": "0x0025eaa6",
+        "size": 261,
+        "size_hex": "0x105",
+        "align": 1
+      }
+    ],
+    "crt0_hints": [
+      "0x00100008: lui r2, 0x0036",
+      "0x0010000c: lui r3, 0x01b8",
+      "0x00100010: addiu r2, r2, -15232 (=> 0x0035c480)",
+      "0x00100014: addiu r3, r3, -17760 (=> 0x01b7baa0)",
+      "0x00100030: addiu r2, r2, 16 (=> 0x00360010)",
+      "0x00100034: lui r4, 0x0036",
+      "0x00100038: lui r5, 0x0000",
+      "0x0010003c: lui r6, 0x0010",
+      "0x00100040: lui r7, 0x0036",
+      "0x00100044: lui r8, 0x0010",
+      "0x00100048: addiu r4, r4, 2928 (=> 0x00360b70)",
+      "0x0010004c: addiu r5, r5, -1 (=> 0xffffffff)",
+      "0x00100050: addiu r6, r6, 0 (=> 0x00100000)",
+      "0x00100054: addiu r7, r7, -14976 (=> 0x0035c580)",
+      "0x00100058: addiu r8, r8, 184 (=> 0x001000b8)",
+      "0x00100060: addiu r3, r0, 60 (=> 0x0000003c)",
+      "0x00100064: syscall",
+      "0x0010006c: lui r4, 0x01b8",
+      "0x00100070: lui r5, 0x0000",
+      "0x00100074: addiu r4, r4, -17760 (=> 0x01b7baa0)",
+      "0x00100078: addiu r5, r5, -1 (=> 0xffffffff)",
+      "0x0010007c: addiu r3, r0, 61 (=> 0x0000003d)",
+      "0x00100080: syscall",
+      "0x00100084: jal 0x001d03e0",
+      "0x00100090: lui r2, 0x0036",
+      "0x00100094: addiu r2, r2, -14976 (=> 0x0035c580)",
+      "0x0010009c: jal 0x001000c0",
+      "0x001000a0: addiu r5, r2, 4 (=> 0x00360004)",
+      "0x001000b8: addiu r3, r0, 35 (=> 0x00000023)",
+      "0x001000bc: syscall",
+      "0x001000c0: addiu r29, r29, -176 (=> 0xffffff50)",
+      "0x001000cc: lui r21, 0x0020",
+      "0x001000dc: lui r19, 0x0020",
+      "0x001000f4: jal 0x001e6610",
+      "0x001000fc: jal 0x00100ee0",
+      "0x00100104: jal 0x00100f70"
+    ]
+  },
+  "interesting_strings": [
+    {
+      "section": ".rodata",
+      "vaddr": "0x00353e70",
+      "text": "\\VOICE\\VOICEALL.ADX;1"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00353e88",
+      "text": "host0:%s"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00353e98",
+      "text": "\\ERDATA.BIN;1"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00353ea8",
+      "text": "cdrom0:\\IOPRP165.IMG;1"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00353ec0",
+      "text": "cdrom0:\\IOP\\SIO2MAN.IRX;1"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00353ee0",
+      "text": "cdrom0:\\IOP\\PADMAN.IRX;1"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00353f00",
+      "text": "cdrom0:\\IOP\\MCMAN.IRX;1"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00353f18",
+      "text": "cdrom0:\\IOP\\MCSERV.IRX;1"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00353f38",
+      "text": "cdrom0:\\IOP\\LIBSD.IRX;1"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00353f50",
+      "text": "cdrom0:\\IOP\\MODMIDI.IRX;1"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00353f70",
+      "text": "cdrom0:\\IOP\\MODHSYN.IRX;1"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00353f90",
+      "text": "cdrom0:\\IOP\\SDRDRV.IRX;1"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00353fb0",
+      "text": "cdrom0:\\IOP\\FSIOPSND.IRX;1"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00353fe0",
+      "text": "AGETEC.PSS"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00353ff0",
+      "text": "EROPEN.PSS"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00354000",
+      "text": "ERDEMO.PSS"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00354080",
+      "text": "TEXT0.PSS"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00354090",
+      "text": "TEXT1.PSS"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x003540a0",
+      "text": "STAFF.PSS"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00354580",
+      "text": "Modify Parameter"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00354bb0",
+      "text": "OtherParam"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00354c70",
+      "text": "Water:      "
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00354f00",
+      "text": "_478Water"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00354f78",
+      "text": "_885Overall Attrib."
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00355718",
+      "text": "_883Greater the value, the less it's visibility."
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x003557b0",
+      "text": "_883[Stereo]"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x003557c0",
+      "text": "Outputs BGM/effects in stereo."
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00355880",
+      "text": "Controller Configuration"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x003559b0",
+      "text": "Perticle Over!!"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00355dbf",
+      "text": "?barrier redo!!"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00356550",
+      "text": "/BISLUS-20015??"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00356570",
+      "text": "/BISLUS-20015"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x003565e8",
+      "text": "Overwrite?"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00356640",
+      "text": "ETERNAL.ICO"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x003567f0",
+      "text": "Please insert MEMORY CARD(PS2)"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00356940",
+      "text": "buffer over."
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00356950",
+      "text": "cdrom0:\\%s;1"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00356960",
+      "text": "File open error"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x003569c8",
+      "text": "pts buffer overflow"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00356a20",
+      "text": "sceLseek() fails (%s): %d"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00356a40",
+      "text": "sceLseek() fails (%s)"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00356aa0",
+      "text": "sceMpegGetPicture() decode error"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00356af0",
+      "text": "sceGsDefDispEnv:Not support displaymode for %d!!"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00356b28",
+      "text": "sceGsPutDrawEnv: DMA Ch.2 does not terminate"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00356b58",
+      "text": "sceGsSyncPath: DMA Ch.1 does not terminate"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00356c38",
+      "text": "sceGsSyncPath: DMA Ch.2 does not terminate"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00356c68",
+      "text": "sceGsSyncPath: VIF1 does not terminate"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00356c98",
+      "text": "sceGsSyncPath: VU1 does not terminate"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00356cc0",
+      "text": "sceGsSyncPath: GIF does not terminate"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00356cf0",
+      "text": "sceGsSetDefLoadImage: too big size"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00356e10",
+      "text": "sceGsExecLoadImage: DMA Ch.2 does not terminate"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00356e50",
+      "text": "sceGsExecStoreImage: DMA Ch.1 does not terminate"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00356e88",
+      "text": "sceGsExecStoreImage: GS does not terminate"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00356eb8",
+      "text": "sceGsExecStoreImage: DMA Ch.1 (GS->MEM) does not terminate"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00356ef8",
+      "text": "sceGsExecStoreImage: Enough data does not reach VIF1"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00357020",
+      "text": "TTY: packet size larger than expect"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00357048",
+      "text": "TTY: receive error"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00357060",
+      "text": "TTY: send err %d"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00357078",
+      "text": "TTY: err ti->wlen=%08x"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00357210",
+      "text": "too long parameter '%s'"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00357230",
+      "text": "libdma: sync timeout"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00357328",
+      "text": "libpad: sceSifSetDma faild"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00357348",
+      "text": "libpad : tPadDma Structure Invalid"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00357370",
+      "text": "libpad: Module version mismatch"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00357398",
+      "text": "libpad: buffer addr is not 64 byte align. %08x"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x003573c8",
+      "text": "ERROR"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00357428",
+      "text": "sceCdCbfunc= %d sceCdCbfunc_num= %d"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00357450",
+      "text": "Libcdvd bind err PowerOffCB"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00357470",
+      "text": "Libcdvd bind err CdSearchFile"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00357508",
+      "text": "Libcdvd bind err N CMD"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00357550",
+      "text": "sceSifWriteBackDCache addr= 0x%08x size= %d"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00357608",
+      "text": "Libcdvd bind err S cmd"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00357620",
+      "text": "Libcdvd bind err %d CD_Init %d"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00357660",
+      "text": "Libcdvd bind err CdDiskReady"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x003576e8",
+      "text": "sceCdStRead call read size= %d mode= %d"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00357718",
+      "text": "sceCdStRead BLK Read cur_size= %d read_size= %d req_size= %d err 0x%x"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00357760",
+      "text": "sceCdStRead BLK Read Ended"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00357780",
+      "text": "sceCdStPause call"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00357798",
+      "text": "sceCdStResume call"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x003577b0",
+      "text": "sceCdStStat call"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x003577f8",
+      "text": "pack_header_field_flag needs to be '0' in PS"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00357878",
+      "text": "image buffer needs to be aligned to 64byte boundary(0x%08x)"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x003578f8",
+      "text": "[MPEG ERROR]%s"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00357908",
+      "text": "vertical size > 2800"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00357b60",
+      "text": "_sliceA0(): error happens"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00357bf0",
+      "text": "load_chroma_intra_quantizer_matrix == 1"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00357c18",
+      "text": "load_chroma_non_intra_quantizer_matrix == 1"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00357c48",
+      "text": "odd number of field pictures"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00357c88",
+      "text": "Too small buffer size for %dx%d picture"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00357cb8",
+      "text": "CSC handler error"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00357cd0",
+      "text": "error "
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00357d48",
+      "text": "bind error libmc "
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00357d60",
+      "text": "libmc: too old release of mcserv.irx"
+    },
+    {
+      "section": ".rodata",
+      "vaddr": "0x00357d88",
+      "text": "libmc: too old release of mcman.irx"
+    },
+    {
+      "section": ".sdata",
+      "vaddr": "0x0035c198",
+      "text": "Water: "
+    },
+    {
+      "section": ".data",
+      "vaddr": "0x00342a10",
+      "text": "WATER"
+    },
+    {
+      "section": ".data",
+      "vaddr": "0x00342d20",
+      "text": "_882Quick MP recover"
+    },
+    {
+      "section": ".data",
+      "vaddr": "0x00342da0",
+      "text": "_882Recover sight"
+    },
+    {
+      "section": ".data",
+      "vaddr": "0x00342dc0",
+      "text": "_882Recover HP"
+    },
+    {
+      "section": ".data",
+      "vaddr": "0x00342de0",
+      "text": "_882Recover MP"
+    },
+    {
+      "section": ".data",
+      "vaddr": "0x00343a50",
+      "text": "Controller"
+    },
+    {
+      "section": ".data",
+      "vaddr": "0x00348658",
+      "text": "Water Shrine"
+    },
+    {
+      "section": ".data",
+      "vaddr": "0x00348670",
+      "text": "Water Shrine"
+    },
+    {
+      "section": ".data",
+      "vaddr": "0x00348718",
+      "text": "Southern Hideout"
+    },
+    {
+      "section": ".data",
+      "vaddr": "0x00348760",
+      "text": "River of Lava"
+    },
+    {
+      "section": ".data",
+      "vaddr": "0x003487c0",
+      "text": "Underground Lake"
+    },
+    {
+      "section": ".data",
+      "vaddr": "0x003487f0",
+      "text": "Tower of Storms"
+    },
+    {
+      "section": ".data",
+      "vaddr": "0x00348808",
+      "text": "Eternal Dimension"
+    },
+    {
+      "section": ".data",
+      "vaddr": "0x00348820",
+      "text": "Eternal Dimension"
+    },
+    {
+      "section": ".data",
+      "vaddr": "0x00348838",
+      "text": "Eternal Dimension"
+    },
+    {
+      "section": ".data",
+      "vaddr": "0x00348850",
+      "text": "Eternal Dimension"
+    },
+    {
+      "section": ".data",
+      "vaddr": "0x00348868",
+      "text": "Eternal Ring"
+    },
+    {
+      "section": ".data",
+      "vaddr": "0x00348d00",
+      "text": "Waterfall Cavern"
+    },
+    {
+      "section": ".data",
+      "vaddr": "0x00349260",
+      "text": "Waterfall Cavern"
+    },
+    {
+      "section": ".data",
+      "vaddr": "0x003492a0",
+      "text": "Water Shrine"
+    },
+    {
+      "section": ".data",
+      "vaddr": "0x003492c0",
+      "text": "Water Shrine B1"
+    },
+    {
+      "section": ".data",
+      "vaddr": "0x003492e0",
+      "text": "Water Shrine B2"
+    },
+    {
+      "section": ".data",
+      "vaddr": "0x00349400",
+      "text": "River of Lava"
+    },
+    {
+      "section": ".data",
+      "vaddr": "0x00349460",
+      "text": "Tower of Storms"
+    },
+    {
+      "section": ".data",
+      "vaddr": "0x00351210",
+      "text": "PsIIlibgraph1620"
+    },
+    {
+      "section": ".data",
+      "vaddr": "0x00351260",
+      "text": "PsIIlibkernl1620"
+    },
+    {
+      "section": ".data",
+      "vaddr": "0x003512c0",
+      "text": "PsIIlibdma  1620"
+    },
+    {
+      "section": ".data",
+      "vaddr": "0x00351340",
+      "text": "PsIIlibpad  1630"
+    },
+    {
+      "section": ".data",
+      "vaddr": "0x003513c0",
+      "text": "PsIIlibcdvd 1650"
+    },
+    {
+      "section": ".data",
+      "vaddr": "0x003514d9",
+      "text": "( 0 0(8PsIIlibmpeg 1620"
+    },
+    {
+      "section": ".data",
+      "vaddr": "0x00351f10",
+      "text": "PsIIlibipu  1620"
+    },
+    {
+      "section": ".data",
+      "vaddr": "0x00351f8f",
+      "text": "9PsIIlibsdr  1620"
+    },
+    {
+      "section": ".data",
+      "vaddr": "0x00351ff8",
+      "text": "PsIIlibmc   1650"
+    }
+  ],
+  "total_interesting_strings": 128
+}

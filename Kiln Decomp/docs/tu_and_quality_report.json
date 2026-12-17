@@ -1,0 +1,336 @@
+{
+  "game": "Eternal Ring",
+  "elf": "SLUS_200.15",
+  "gp": "0x00360b70",
+  "tu_scan": {
+    "total_studio_functions": 2985,
+    "total_tu_groups": 2283,
+    "multi_function_tu_groups": 21,
+    "functions_in_multi_groups": 723,
+    "largest_tu_group_size": 189,
+    "must_cut_boundaries": [
+      {
+        "after_func": "sub_001000C0",
+        "after_va": "0x001000c0",
+        "before_func": "sub_00101F20",
+        "before_va": "0x00101f20",
+        "duplicate_string": "Can't save without MEMORY CARD(PS2)."
+      },
+      {
+        "after_func": "sub_001000C0",
+        "after_va": "0x001000c0",
+        "before_func": "sub_00101F20",
+        "before_va": "0x00101f20",
+        "duplicate_string": "Re-check"
+      },
+      {
+        "after_func": "sub_001000C0",
+        "after_va": "0x001000c0",
+        "before_func": "sub_00101F20",
+        "before_va": "0x00101f20",
+        "duplicate_string": "Not enough space for save."
+      },
+      {
+        "after_func": "sub_00101F20",
+        "after_va": "0x00101f20",
+        "before_func": "sub_001C46C8",
+        "before_va": "0x001c46c8",
+        "duplicate_string": "Not enough space for save."
+      },
+      {
+        "after_func": "sub_001000C0",
+        "after_va": "0x001000c0",
+        "before_func": "sub_00101F20",
+        "before_va": "0x00101f20",
+        "duplicate_string": "Min. 100KB needed."
+      },
+      {
+        "after_func": "sub_00101F20",
+        "after_va": "0x00101f20",
+        "before_func": "sub_001C46C8",
+        "before_va": "0x001c46c8",
+        "duplicate_string": "Min. 100KB needed."
+      },
+      {
+        "after_func": "sub_001EA650",
+        "after_va": "0x001ea650",
+        "before_func": "sub_001EBE28",
+        "before_va": "0x001ebe28",
+        "duplicate_string": "NaN"
+      },
+      {
+        "after_func": "sub_00103E30",
+        "after_va": "0x00103e30",
+        "before_func": "sub_001C8C80",
+        "before_va": "0x001c8c80",
+        "duplicate_string": "%s\n"
+      }
+    ],
+    "top_multi_tu_groups": [
+      {
+        "start_va": "0x001bcda0",
+        "end_va": "0x001c4240",
+        "function_count": 189,
+        "first_func": "sub_001BCDA0",
+        "last_func": "sub_001C4118",
+        "sample_reasons": [
+          "static 0x0035c54c (.sbss) shared by sub_001BCDA0..sub_001BD258",
+          "static 0x01b1f2b0 (.bss) shared by sub_001BCDA0..sub_001BE250",
+          "static 0x01b1eeb0 (.bss) shared by sub_001BDC08..sub_001BDD80",
+          "static 0x01b1f2b0 (.bss) shared by sub_001BCDA0..sub_001BE250"
+        ]
+      },
+      {
+        "start_va": "0x001653e0",
+        "end_va": "0x00175d38",
+        "function_count": 112,
+        "first_func": "sub_001653E0",
+        "last_func": "sub_00175BC0",
+        "sample_reasons": [
+          "static 0x0035c500 (.sbss) shared by sub_001653E0..sub_00166410",
+          "static 0x0035c4d0 (.sbss) shared by sub_00165420..sub_00174C30",
+          "static 0x0035c4d4 (.sbss) shared by sub_00165420..sub_00175BC0"
+        ]
+      },
+      {
+        "start_va": "0x00100008",
+        "end_va": "0x0010e350",
+        "function_count": 82,
+        "first_func": "sub_00100008",
+        "last_func": "sub_0010E028",
+        "sample_reasons": [
+          "static 0x0035c480 (.sbss) shared by sub_00100008..sub_0010E028"
+        ]
+      },
+      {
+        "start_va": "0x001d0c88",
+        "end_va": "0x001d9a58",
+        "function_count": 67,
+        "first_func": "sub_001D0C88",
+        "last_func": "sub_001D98D8",
+        "sample_reasons": [
+          ".bss address order: 0x01b73ec0 used before 0x01b6fff0 finishes",
+          "static 0x01b6fff0 (.bss) shared by sub_001D89F0..sub_001D98D8"
+        ]
+      },
+      {
+        "start_va": "0x00125330",
+        "end_va": "0x0012a1a0",
+        "function_count": 46,
+        "first_func": "sub_00125330",
+        "last_func": "sub_00129C70",
+        "sample_reasons": [
+          "static 0x01ade260 (.bss) shared by sub_00125330..sub_00129C70"
+        ]
+      },
+      {
+        "start_va": "0x0018da18",
+        "end_va": "0x00192ab0",
+        "function_count": 42,
+        "first_func": "sub_0018DA18",
+        "last_func": "sub_001929F0",
+        "sample_reasons": [
+          "static 0x00440000 (.bss) shared by sub_0018DA18..sub_001929F0"
+        ]
+      },
+      {
+        "start_va": "0x00198158",
+        "end_va": "0x0019b610",
+        "function_count": 34,
+        "first_func": "sub_00198158",
+        "last_func": "sub_0019B270",
+        "sample_reasons": [
+          "static 0x00370000 (.bss) shared by sub_00198158..sub_0019B270"
+        ]
+      },
+      {
+        "start_va": "0x001cb528",
+        "end_va": "0x001ce130",
+        "function_count": 29,
+        "first_func": "sub_001CB528",
+        "last_func": "sub_001CE0D8",
+        "sample_reasons": [
+          "static 0x0035c554 (.sbss) shared by sub_001CB528..sub_001CE0D8"
+        ]
+      },
+      {
+        "start_va": "0x001636a0",
+        "end_va": "0x00164760",
+        "function_count": 17,
+        "first_func": "sub_001636A0",
+        "last_func": "sub_00164728",
+        "sample_reasons": [
+          "static 0x0035c4a8 (.sbss) shared by sub_001636A0..sub_00164728"
+        ]
+      },
+      {
+        "start_va": "0x001772d0",
+        "end_va": "0x0017a0d0",
+        "function_count": 16,
+        "first_func": "sub_001772D0",
+        "last_func": "sub_00179B30",
+        "sample_reasons": [
+          "static 0x0035c544 (.sbss) shared by sub_001772D0..sub_00178C60",
+          "static 0x0035c530 (.sbss) shared by sub_001772E8..sub_00178028",
+          "static 0x0035c540 (.sbss) shared by sub_001772E8..sub_00179B30"
+        ]
+      },
+      {
+        "start_va": "0x001e6610",
+        "end_va": "0x001e8a58",
+        "function_count": 15,
+        "first_func": "sub_001E6610",
+        "last_func": "sub_001E88F0",
+        "sample_reasons": [
+          "static 0x01b7b8c0 (.bss) shared by sub_001E6610..sub_001E88F0"
+        ]
+      },
+      {
+        "start_va": "0x001649a0",
+        "end_va": "0x001652e8",
+        "function_count": 14,
+        "first_func": "sub_001649A0",
+        "last_func": "sub_00165280",
+        "sample_reasons": [
+          "static 0x0035c4c0 (.sbss) shared by sub_001649A0..sub_00164CA0",
+          "static 0x0035c4c4 (.sbss) shared by sub_001649A0..sub_00165280"
+        ]
+      },
+      {
+        "start_va": "0x001ea300",
+        "end_va": "0x001eb818",
+        "function_count": 12,
+        "first_func": "sub_001EA300",
+        "last_func": "sub_001EA9F8",
+        "sample_reasons": [
+          ".rodata address order: 0x003587e0 used before 0x00358740 finishes",
+          ".rodata address order: 0x00358760 used before 0x00358740 finishes"
+        ]
+      },
+      {
+        "start_va": "0x0011e488",
+        "end_va": "0x00122988",
+        "function_count": 10,
+        "first_func": "sub_0011E488",
+        "last_func": "sub_001220A0",
+        "sample_reasons": [
+          "static 0x01adde60 (.bss) shared by sub_0011E488..sub_001220A0"
+        ]
+      },
+      {
+        "start_va": "0x001efb38",
+        "end_va": "0x001f00e8",
+        "function_count": 10,
+        "first_func": "sub_001EFB38",
+        "last_func": "sub_001F0088",
+        "sample_reasons": [
+          "static 0x0035c568 (.sbss) shared by sub_001EFB38..sub_001F0088"
+        ]
+      },
+      {
+        "start_va": "0x001caa58",
+        "end_va": "0x001cb528",
+        "function_count": 8,
+        "first_func": "sub_001CAA58",
+        "last_func": "sub_001CB500",
+        "sample_reasons": [
+          "static 0x01b72600 (.bss) shared by sub_001CAA58..sub_001CB500"
+        ]
+      },
+      {
+        "start_va": "0x001c4240",
+        "end_va": "0x001c46c8",
+        "function_count": 7,
+        "first_func": "sub_001C4240",
+        "last_func": "sub_001C4668",
+        "sample_reasons": [
+          "string 0x003567a8 (.rodata) shared by sub_001C4240..sub_001C4390",
+          "string 0x003567f0 (.rodata) shared by sub_001C4390..sub_001C4608",
+          ".rodata address order: 0x00356830 used before 0x00356810 finishes"
+        ]
+      },
+      {
+        "start_va": "0x001ca0c0",
+        "end_va": "0x001ca8d8",
+        "function_count": 5,
+        "first_func": "sub_001CA0C0",
+        "last_func": "sub_001CA6E8",
+        "sample_reasons": [
+          ".bss address order: 0x01b31d00 used before 0x01b2fff0 finishes"
+        ]
+      },
+      {
+        "start_va": "0x00157c58",
+        "end_va": "0x00157f38",
+        "function_count": 3,
+        "first_func": "sub_00157C58",
+        "last_func": "sub_00157E40",
+        "sample_reasons": [
+          "string 0x0035c1b8 (.sdata) shared by sub_00157C58..sub_00157E40"
+        ]
+      },
+      {
+        "start_va": "0x001766e0",
+        "end_va": "0x00176810",
+        "function_count": 3,
+        "first_func": "sub_001766E0",
+        "last_func": "sub_00176738",
+        "sample_reasons": [
+          "static 0x01aded90 (.bss) shared by sub_001766E0..sub_00176738"
+        ]
+      },
+      {
+        "start_va": "0x0010e690",
+        "end_va": "0x0010f768",
+        "function_count": 2,
+        "first_func": "sub_0010E690",
+        "last_func": "sub_0010EC20",
+        "sample_reasons": [
+          "static 0x0035c48c (.sbss) shared by sub_0010E690..sub_0010EC20"
+        ]
+      }
+    ]
+  },
+  "sdk_masked_signature_count": 0,
+  "readability_and_abi": {
+    "silo_decomp_metrics": {
+      "files_scanned": 5,
+      "structs_recovered": "9 / 9 (100.00%)",
+      "struct_fields_named": "127 / 127 (100.00%)",
+      "padding_fields_excluded": 27,
+      "field_uses_named": "9 / 9 (100.00%)",
+      "bit_operations_named": "0 / 0 (100.00%)",
+      "raw_pointer_offset_casts": 0,
+      "gotos": 0,
+      "match_comments": 0
+    },
+    "reference_kfiv_decomp_metrics": null,
+    "lint_rule_counts": {
+      "files_checked": 5,
+      "clean_files": 5,
+      "total_findings": 0,
+      "rule_counts": {
+        "m2c-name": 0,
+        "raw-type": 0,
+        "short-name": 0,
+        "hex-name": 0,
+        "match-artifact": 0,
+        "local-struct": 0,
+        "generic-type": 0,
+        "offset-cast": 0,
+        "hw-define": 0,
+        "compound-assign": 0,
+        "pasted-types": 0,
+        "inline-address": 0,
+        "proto-conflict": 0,
+        "raw-case-label": 0,
+        "unnamed-bitmask": 0
+      }
+    },
+    "reference_lint_rule_counts": null,
+    "cross_tu_abi_mismatches": {},
+    "cross_tu_abi_mismatch_count": 0
+  },
+  "retail_bugs_mapped_count": 0,
+  "retail_bugs_sample": []
+}
