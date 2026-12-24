@@ -1,21 +1,11 @@
 /* Model LOD packet selection and depth culling helpers. */
 #include "common.h"
+#include "hw/vu0_intrinsics.h"
 #include "gfx/tex_ops_b.h"
 
 static void tex_ops_b_transform_world_pos(TexOpsBModelInstance *inst) {
 #ifdef __mips__
-    __asm__ volatile(
-        "lqc2 $vf25, 0x30(%2)\n"
-        "lqc2 $vf1, 0x0(%1)\n"
-        "lqc2 $vf2, 0x10(%1)\n"
-        "lqc2 $vf3, 0x20(%1)\n"
-        "lqc2 $vf4, 0x30(%1)\n"
-        "vmulax.xyzw ACC, $vf1, $vf25x\n"
-        "vmadday.xyzw ACC, $vf2, $vf25y\n"
-        "vmaddaz.xyzw ACC, $vf3, $vf25z\n"
-        "vmaddw.xyzw $vf25, $vf4, $vf25w\n"
-        "sqc2 $vf25, 0x30(%0)\n"
-        : : "r"(inst->view_mat), "r"(world_view_matrix), "r"(inst->world_mat) : "memory");
+    er_hw_transform_world_pos(inst->view_mat, world_view_matrix, inst->world_mat);
 #else
     sceVu0ApplyMatrix(inst->view_mat[3], world_view_matrix, inst->world_mat[3]);
 #endif

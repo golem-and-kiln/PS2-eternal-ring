@@ -3,11 +3,8 @@
 #define ER_MAP_MAP_WORLD_H
 
 #include "common.h"
+#include "types/map_spell_vec4.h"
 #include <libvu0.h>
-
-typedef struct {
-    sceVu0FVECTOR vec;
-} MapSpellVec4;
 
 typedef struct {
     u8 pad_00[0xE8];

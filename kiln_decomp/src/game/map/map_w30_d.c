@@ -52,7 +52,7 @@ void map_w30_d_dive_reset(MapW30DCtrl *ctrl, MapW30DActor *actor) {
     switch (ctrl->step_state) {
         case 0:
             // match: retail passes ctrl in $a0 before effect_behav_rand_slot
-            effect_behav_init_slot(ctrl, actor, ((s32 (*)(MapW30DCtrl *))effect_behav_rand_slot)(ctrl));
+            effect_behav_init_slot(ctrl, actor, ((s32 (*)(MapW30DCtrl *))(void *)effect_behav_rand_slot)(ctrl));
             ctrl->track_target = 1;
             entity_act_c_blend_channels(ctrl, 3, 0xB, 1, 1, 0, 1.0f);
             ctrl->step_state++;

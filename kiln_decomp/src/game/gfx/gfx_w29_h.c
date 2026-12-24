@@ -1,6 +1,7 @@
 /* Batch screen-space vertex projection helper. */
 #include "common.h"
 #include "gfx/gfx_w29_h.h"
+#include "hw/vu0_intrinsics.h"
 
 void gfx_w29_h_project_vertices(sceVu0FVECTOR *dst, sceVu0FVECTOR *src, s32 count) {
     s32 batch;
@@ -8,9 +9,7 @@ void gfx_w29_h_project_vertices(sceVu0FVECTOR *dst, sceVu0FVECTOR *src, s32 coun
 
     batch = count / 3;
     do {
-#ifdef __mips__
-        __asm__ volatile("pref 0x0, 0x30(%0)" : : "r"(src));
-#endif
+er_hw_prefetch_30(src);
         Vu0_ProjectToScreen3(dst, dst + 1, dst + 2, src, src + 1, src + 2);
         dst += 3;
         batch--;

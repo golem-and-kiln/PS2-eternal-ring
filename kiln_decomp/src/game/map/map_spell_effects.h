@@ -6,9 +6,7 @@
 #include <libvu0.h>
 #include "math/vu0.h"
 
-typedef struct {
-    sceVu0FVECTOR vec;
-} MapSpellVec4;
+#include "types/map_spell_vec4.h"
 
 typedef struct {
     u8 pad_00[0x90]; /* 0x00 */

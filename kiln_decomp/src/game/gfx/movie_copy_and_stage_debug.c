@@ -3,6 +3,7 @@
 #include "gfx/movie_copy_and_stage_debug.h"
 #include "input/pad.h"
 #include <stdint.h>
+#include <stddef.h>
 
 s32 MovieVideo_CopyTwoAreas(u8 *dest0, s32 dest0_size, u8 *dest1, s32 dest1_size, u8 *source0,
                             s32 source0_size, u8 *source1, s32 source1_size) {

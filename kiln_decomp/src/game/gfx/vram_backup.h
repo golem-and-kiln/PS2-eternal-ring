@@ -12,20 +12,20 @@
 #define VRAM_PAGE_SECONDARY_HEIGHT 64
 #define VRAM_PSMCT32               0
 
-typedef struct sceGsStoreImage {
+typedef struct VramGsStoreImage {
     Uint128 packet[7];
-} sceGsStoreImage;
+} VramGsStoreImage;
 
-typedef struct sceGsLoadImage {
+typedef struct VramGsLoadImage {
     Uint128 packet[6];
-} sceGsLoadImage;
+} VramGsLoadImage;
 
 extern u8 model_proj_vert_buf[];
 extern u8 model_lit_color_buf[];
 
 extern void FlushCache(s32 mode);
 extern void sceGsSetDefStoreImage(
-    sceGsStoreImage *transfer,
+    VramGsStoreImage *transfer,
     s16 vram_addr,
     s16 buf_width,
     s16 pixel_mode,
@@ -33,9 +33,9 @@ extern void sceGsSetDefStoreImage(
     s16 origin_y,
     s16 width,
     s16 height);
-extern s32 sceGsExecStoreImage(sceGsStoreImage *transfer, void *dst);
+extern s32 sceGsExecStoreImage(VramGsStoreImage *transfer, void *dst);
 extern void sceGsSetDefLoadImage(
-    sceGsLoadImage *transfer,
+    VramGsLoadImage *transfer,
     s16 vram_addr,
     s16 buf_width,
     s16 pixel_mode,
@@ -43,7 +43,7 @@ extern void sceGsSetDefLoadImage(
     s16 origin_y,
     s16 width,
     s16 height);
-extern s32 sceGsExecLoadImage(sceGsLoadImage *transfer, const void *src);
+extern s32 sceGsExecLoadImage(VramGsLoadImage *transfer, const void *src);
 
 void Vram_SaveTexturePages(void);
 void Vram_RestoreTexturePages(void);

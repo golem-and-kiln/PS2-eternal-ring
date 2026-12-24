@@ -4,6 +4,7 @@
 #include "eeregs.h"
 #include <eekernel.h>
 #include <stdint.h>
+#include <stddef.h>
 
 static u8 *gfx_movie_uncached_ptr(u8 *addr) {
     return (u8 *)(uintptr_t)(((u32)(uintptr_t)addr & EE_PHYSICAL_ADDRESS_MASK) | EE_UNCACHED_ALIAS);

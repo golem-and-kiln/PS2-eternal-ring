@@ -4,7 +4,7 @@
  "platform": "ps2",
  "mode": "semantic",
  "verify": "Semantic C99 + Oracle",
- "generated": "2026-12-13",
+ "generated": "2026-12-24",
  "measures": {
   "complete_code": 838360,
   "complete_code_percent": 100.0,
@@ -21,6 +21,8 @@
   "named_code": 0,
   "named_functions": 3609,
   "oracle_verified_functions": 9,
+  "oracle_shadow_functions": 9,
+  "oracle_trace_only_functions": 0,
   "oracle_shadow_calls": 72,
   "oracle_shadow_mismatches": 0,
   "shadow_verified": true,
@@ -84,7 +86,7 @@
  "authored_c": {
   "files": 938,
   "sdk_files": 303,
-  "lines": 82421,
+  "lines": 81906,
   "functions": 2829,
   "code_bytes": 838360,
   "clean_files": 938,
@@ -93,18 +95,20 @@
   "unresolved_extern_unique": 0,
   "unresolved_externs_sample": [],
   "lint_findings": 0,
-  "lint_by_rule": {}
+  "lint_by_rule": {},
+  "nul_corrupt_files": 0,
+  "nul_corrupt_sample": []
  },
  "readability": {
-  "total_structs": 1724,
-  "recovered_structs": 1724,
-  "total_fields": 7611,
-  "named_fields": 7611,
+  "total_structs": 1723,
+  "recovered_structs": 1723,
+  "total_fields": 7610,
+  "named_fields": 7610,
   "unnamed_fields": 0,
   "todo_fields": 0,
   "padding_fields": 2748,
-  "field_uses": 31645,
-  "named_field_uses": 31645,
+  "field_uses": 31647,
+  "named_field_uses": 31647,
   "bit_ops": 888,
   "named_bit_ops": 490,
   "fn_ptr_casts": 8,
@@ -114,11 +118,12 @@
   "comment_unk_names": 0,
   "raw_case_labels": 1233,
   "raw_state_values": 1117,
-  "plain_pointer_casts": 405,
+  "plain_pointer_casts": 406,
   "placeholder_params": 0,
   "raw_float_constants": 1300,
   "local_declarations": 0,
   "local_declarations_in_headers": 0,
+  "local_volatile": 11,
   "total_globals": 1159,
   "named_globals": 1159
  },
@@ -134,11 +139,32 @@
   "max_file_lines": 1601,
   "c_file_count": 938,
   "export_ready": true,
-  "export_dir": "<path/to/eternal-ring-decomp>",
+  "export_dir": "exports/eternal-ring-decomp",
   "hex_globals_sample": [],
   "shadow_calls": 72,
   "shadow_mismatches": 0,
   "shadow_verified": true
+ },
+ "standards": {
+  "version": "2026-12-24.1",
+  "refuse_total": 0,
+  "refuse_by_rule": {},
+  "flag_total": 6418,
+  "flag_by_rule": {
+   "todo_fields": 0,
+   "trace_only_overrides": 0,
+   "untagged_provenance": 4768,
+   "local_volatile": 11,
+   "raw_case_labels": 1233,
+   "plain_pointer_casts": 406,
+   "partial_files": 0
+  },
+  "exceptions_applied": 0,
+  "provenance": {
+   "tagged_symbols": 0,
+   "untagged_named_symbols": 4768,
+   "by_source": {}
+  }
  },
  "units": [
   {

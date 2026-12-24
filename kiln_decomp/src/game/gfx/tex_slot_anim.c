@@ -112,8 +112,8 @@ void Texture_UploadTableAll(char *base) {
 }
 
 void gfx_cache_texture_table_slot(void *base, s32 slot) {
-    sceGsStoreImage store_img;
-    sceGsLoadImage load_img;
+    VramGsStoreImage store_img;
+    VramGsLoadImage load_img;
 
     sceGsSetDefStoreImage(&store_img, 0x3C00, 1, 0, 0, 0, 0x40, 0x20);
     FlushCache(0);

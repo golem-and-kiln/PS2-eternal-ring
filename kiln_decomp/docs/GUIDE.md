@@ -4,9 +4,9 @@ A plain-English map of the **Eternal Ring** semantic C99 codebase for researcher
 
 ## Quick Stats
 
-- 938 files totaling 82,421 lines of code
+- 938 files totaling 81,906 lines of code
 - 2,829 functions with 3,609 symbols named
-- 1,724 structs, 7,611 fields, 1,159 globals
+- 1,723 structs, 7,610 fields, 1,159 globals
 
 ## Where to Find Things (`src/game/`)
 

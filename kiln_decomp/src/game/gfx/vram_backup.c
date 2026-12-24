@@ -11,7 +11,7 @@
 
 /* Copies the 256x128 and 256x64 32-bit VRAM pages out to EE backup buffers. */
 void Vram_SaveTexturePages(void) {
-    sceGsStoreImage transfer;
+    VramGsStoreImage transfer;
 
     sceGsSetDefStoreImage(
         &transfer,
@@ -42,7 +42,7 @@ void Vram_SaveTexturePages(void) {
 
 /* Uploads the two backed-up EE buffers back into GS VRAM at pages 0x2640 and 0x3C40. */
 void Vram_RestoreTexturePages(void) {
-    sceGsLoadImage transfer;
+    VramGsLoadImage transfer;
 
     sceGsSetDefLoadImage(
         &transfer,
